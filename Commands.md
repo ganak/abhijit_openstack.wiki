@@ -1,0 +1,2 @@
+openstack stack failures list
+
